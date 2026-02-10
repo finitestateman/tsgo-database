@@ -1,0 +1,21 @@
+{
+  "name": "my-fast-project",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsgo",
+    "check": "tsgo --noEmit",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@types/pg": "^8.16.0",
+    "mongodb": "^7.1.0",
+    "pg": "^8.18.0",
+    "redis": "^5.10.0"
+  },
+  "devDependencies": {
+    "@typescript/native-preview": "^7.0.0-dev.20260210.1",
+    "tsx": "^4.7.1"
+  }
+}
